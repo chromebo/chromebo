@@ -10,6 +10,7 @@
 - Discord - [dal_dal_doma](https://discord.com/users/224483578237419532)
 - TG - @Pibodey
 - Itch.io (мои игровые pet-проекты) - [chromebo.itch.io](https://chromebo.itch.io)
+- Email: trimiskaif@gmail.com
 - Также можно посмотреть другие мои pet-проекты на этом GitHub аккаунте. 
 
 Ниже описание моего участия на различных проектах:
