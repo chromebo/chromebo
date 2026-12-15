@@ -1,6 +1,6 @@
 # About-me
 
-[EN] | <b>[RU]</b>
+[EN](https://github.com/chromebo/chromebo/blob/main/README.md) | <b>[RU](https://github.com/chromebo/chromebo/blob/main/README_RU.md)</b>
 
 Привет!
 Я программист, в основном работаю в Gamedev сфере. Имею несколько лет опыта с движком Godot и GDScript (включая pet-проекты). Расширяю стэк: Unity и C#. 
