@@ -1,39 +1,40 @@
 # about-me
 
 Привет!
-Я программист, в основном работаю в Gamedev сфере. Имею несколько лет опыта с движком Godot и GDScript ( включая pet-проекты ). Расширяю стэк: Unity и C#. 
+Я программист, в основном работаю в Gamedev сфере. Имею несколько лет опыта с движком Godot и GDScript (включая pet-проекты). Расширяю стэк: Unity и C#. 
 Имею около года опыта работы во фрилансе. 
 
 Ссылки:
-- Discord - dal_dal_doma
+- Discord - [dal_dal_doma](https://discord.com/users/224483578237419532)
 - TG - @Pibodey
-- Itch.io (мои игровые pet-проекты) - chromebo.itch.io
+- Itch.io (мои игровые pet-проекты) - [chromebo.itch.io](https://chromebo.itch.io)
 - Также можно посмотреть другие мои pet-проекты на этом GitHub аккаунте. 
 
 Ниже описание моего участия на различных проектах:
-
-
-## Gems of Lust
-  - 6 месяцев
-  - Godot + GDScript
-  - Добавил около десятка дополнительных match-3 механик. И занимался поддержкой проекта 
 
 ## Energy Roller
   - 2 месяца
   - Back: C# + ASP.NET / Front: Godot + C#
   - Создал с нуля архитектуру клиент-серверного решения. Реализовал клиент, сервер и их взаимодействие. Занимался также визуалом, UI дизайном.
   [![Energy Roller — демо](https://img.youtube.com/vi/nkvPkUYvv5E/maxresdefault.jpg)](https://youtu.be/nkvPkUYvv5E)
-  
-## Red Phantom
-  - 2 месяца
+
+## Gems of Lust
+  - 6 месяцев
   - Godot + GDScript
-  - Сделал загрузку уровней почти бесшовной (с 13.2 сек. до почти 3 сек.). Ввёл пару новых UI экранов. Занимался рефакторингом кодовой базы поддержкой проекта в целом. 
+  - Добавил около десятка дополнительных match-3 механик, занимался поддержкой проекта
+  [![Gems of Lust mechanics Demo](https://img.youtube.com/vi/6x6ezCrFGXA/maxresdefault.jpg)](https://youtu.be/6x6ezCrFGXA)
 
 ## Mantis
   - 2 месяца 
   - Godot + GDScript
-  - Реализовывал функционала сервера на клиенте. Реализовал процедурную генерацию бесконечной 2D карты. А также базу игры как таковую .
+  - Реализовывал функционал сервера на клиенте. Реализовал процедурную генерацию бесконечной 2D карты. А также базу игры как таковую.
   [![Mantis — демо](https://img.youtube.com/vi/ikcACLJ78H4/maxresdefault.jpg)](https://youtu.be/ikcACLJ78H4)
+  
+## Red Phantom
+  - 2 месяца
+  - Godot + GDScript
+  - Сделал загрузку уровней почти бесшовной (с 13.2 сек. до почти 3 сек.). Ввёл пару новых UI экранов. Занимался рефакторингом кодовой базы поддержкой проекта в целом.
+  [![Some changes Demo](https://img.youtube.com/vi/udYMIecKdbA/maxresdefault.jpg)](https://youtu.be/udYMIecKdbA)
 
 ## Lunar Lakes
   - 2 месяца
@@ -44,11 +45,11 @@
 ## Point-and-click Quest
   - 1 месяц
   - Godot + GDScript
-  - Занимался рефакторингом и переработкой архитектуры проекта и также добавлением нового функционала.
+  - Проводил рефакторинг и переработку архитектуры проекта и также добавлял нового функционала.
   [![Point-and-click Quest — демо](https://img.youtube.com/vi/-YsOh2ADVR8/maxresdefault.jpg)](https://youtu.be/-YsOh2ADVR8)
 
 ## RPG Prototype
   - 2 недели
   - Godot + C#
-  - Реализовал стейт машины персонажа.
+  - Реализовал стейт машину персонажа.
   [![RPG Prototype — демо](https://img.youtube.com/vi/6ZhLa7RfvdM/maxresdefault.jpg)](https://youtu.be/6ZhLa7RfvdM)
