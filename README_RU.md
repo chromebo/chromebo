@@ -24,6 +24,7 @@
   - 6 месяцев
   - Godot + GDScript
   - Добавил около десятка дополнительных match-3 механик, занимался поддержкой проекта
+  [Ссылка](https://t.me/playdeckbot/game?startapp=eyJnYW1lIjp7ImtleSI6Imc2S2x0YzhTbjUifSwibGFiZWxzIjpbImRldiJdfQ==)
   [![Gems of Lust mechanics Demo](https://img.youtube.com/vi/6x6ezCrFGXA/maxresdefault.jpg)](https://youtu.be/6x6ezCrFGXA)
 
 ## Mantis
@@ -42,6 +43,7 @@
   - 2 месяца
   - Godot + GDScript
   - Занимался вводом визуальных ассетов, созданием анимаций, и реализацией UI дизайнов по макетам
+  [Ссылка](https://store.steampowered.com/app/4037400/Lunar_Lakes/)
   [![Lunar Lakes — демо](https://img.youtube.com/vi/8ggEGz-o_jI/maxresdefault.jpg)](https://youtu.be/8ggEGz-o_jI)
 
 ## Point-and-click Quest
